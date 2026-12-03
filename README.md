@@ -48,13 +48,13 @@ $$
 24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{局在・剛体・結晶軸}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{非局在・流体・回転位相}}
 $$
 
-  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（$s = 0$）を挟んだ対称な「4＋4」惑星階層が導出される。
+  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（ $s = 0$ ）を挟んだ対称な「4＋4」惑星階層が導出される。
   
 | Domain / 階層領域 | Pre-Projection Algebra / 射影前の代数構造 | Projected Expression / 射影降下後の表現 | Dominant Component / 支配成分 |
 | :--- | :--- | :--- | :--- |
 | **Core / 中心核** | $H_4$ Golden-Ratio Phase Lock ($C_{720}$) | **Sun** (Discrete Fusion & Thermal Lock) / **太陽** | Phase-Lock Origin / 位相ロック原点 |
 | **Inner Zone / 内側領域** (4 Nodes) | Half-projection of **16-cell (8 vertices)**; 4 quaternion zero-seats $(1, i, j, k)$ | **Mercury, Venus, Earth, Mars** (Rigid crystalline bodies stripped of $P_1$ volatiles) / **水星・金星・地球・火星** | **$P_2$ Dominant** (Localized / Solid) |
-| **Dual Wall / 双対境界壁** | Self-dual inversion plane ($P_1 = P_2$ at $s = 0$) | **Sun–Jupiter Barycentric Wall & Main Asteroid Belt** / **太陽・木星の2重重心 ＆ 小惑星帯** | **$P_1 = P_2$ Critical** |
+| **Dual Wall / 双対境界壁** | Self-dual inversion plane ($P_1 = P_2$ at  $s = 0$ ) | **Sun–Jupiter Barycentric Wall & Main Asteroid Belt** / **太陽・木星の2重重心 ＆ 小惑星帯** | **$P_1 = P_2$ Critical** |
 | **Outer Zone / 外側領域** (4 Nodes) | 4-way partition of **8-cell (16 vertices)**; 4 orthogonal angular-momentum sinks | **Jupiter, Saturn, Uranus, Neptune** (Topological fluid & ice vortices) / **木星・土星・天王星・海王星** | **$P_1$ Dominant** (Non-local / Fluid) |
 
 ---

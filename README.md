@@ -35,17 +35,21 @@
 * **English:**  
   Prior to projection descent into 3D space, the structural skeleton of the system is governed by the self-dual 24-cell ($F_4$ symmetry, corresponding to the 24 Hurwitz unit quaternions). Its 24 vertices split orthogonally into two dual polytopes:
 
-  $$24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{Localized / Rigid / Crystalline}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{Non-local / Fluid / Rotational}}$$
+$$
+24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{Localized / Rigid / Crystalline}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{Non-local / Fluid / Rotational}}
+$$
 
   Upon projection descent (half-projection sign degeneracy), this $8 + 16$ dual split unfolds into a symmetric "4 + 4" planetary hierarchy separated by a self-dual boundary wall ($s = 0$):
 
 * **日本語:**  
-  3次元空間へ射影降下する前の4次元四元数空間 $\mathbb{H}$ において、太陽系の構造骨格は自己双対多胞体である**正24胞体（24-cell / $F_4$ 対称群、フルヴィッツの24単元）**によって規定される。その24頂点は、幾何学的に直交する2つの双対多胞体へと厳密に分離される。
+  3次元空間へ射影降下する前の4次元四元数空間 $\mathbb{H}$ において、太陽系の構造骨格は自己双対多胞体である **正24胞体**（24-cell / $F_4$ 対称群、フルヴィッツの24単元）によって規定される。その24頂点は、幾何学的に直交する2つの双対多胞体へと厳密に分離される。
 
-  $$24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{局在・剛体・結晶軸}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{非局在・流体・回転位相}}$$
+$$
+24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{局在・剛体・結晶軸}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{非局在・流体・回転位相}}
+$$
 
-  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（ $s = 0$ ）を挟んだ**対称な「4＋4」惑星階層**が導出される。
-
+  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（$s = 0$）を挟んだ対称な「4＋4」惑星階層が導出される。
+  
 | Domain / 階層領域 | Pre-Projection Algebra / 射影前の代数構造 | Projected Expression / 射影降下後の表現 | Dominant Component / 支配成分 |
 | :--- | :--- | :--- | :--- |
 | **Core / 中心核** | $H_4$ Golden-Ratio Phase Lock ($C_{720}$) | **Sun** (Discrete Fusion & Thermal Lock) / **太陽** | Phase-Lock Origin / 位相ロック原点 |

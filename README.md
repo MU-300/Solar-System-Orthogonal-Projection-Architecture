@@ -1,5 +1,5 @@
 # Orthogonal Projection Architecture of the Solar System: Dual Decomposition of the 24-Cell ($F_4$), Barycentric Boundary Apoptosis, and Hopf Unwinding
-# 太陽系の直交射影アーキテクチャ：正24胞体（$F_4$）の双対分割・2重重心アポトーシス・ホップ束の巻き戻し
+# 太陽系の直交射影アーキテクチャ：正24胞体（ $F_4$ ）の双対分割・2重重心アポトーシス・ホップ束の巻き戻し
 
 **Author:** Moriaki Mizuno (MU-300 / Jayhawk)  
 **License:** CC0 1.0 Universal (Public Domain Dedication)
@@ -12,7 +12,7 @@
   This repository presents a purely algebraic, dimensionless, and non-metric structural model derived from high-dimensional lattice symmetries ($E_8 / H_4 / F_4$), orthogonal projection operators ($P_1 + P_2 = 1, \, P_1 P_2 = 0$), and discrete cyclic frame rates ($C_n$). It intentionally excludes continuous physical time, human-defined measurement units (meters, AU, kilograms, degrees), and stochastic planetesimal collision hypotheses. All planetary hierarchies, gaps, and axial orientations are treated strictly as scale-free topological invariants and projection ratios inherited from the source manifold ($S^3 / \mathbb{H}$).
 
 * **日本語:**  
-  本リポジトリは、高次元格子対称性（$E_8 / H_4 / F_4$）、直交射影演算子（$P_1 + P_2 = 1, \, P_1 P_2 = 0$）、および離散的な巡回フレームレート（$C_n$）から導出される純粋代数・無次元・非計量の構造モデルを提示するものである。連続的な物理時間、人間が定義した計量単位（メートル、天文単位、質量、角度の度数法）、および偶然の微惑星衝突仮説は一切排除されている。すべての惑星階層、空隙、および自転軸の配向は、射影元（$S^3 / \mathbb{H}$）から継承されたスケール不変なトポロジカル不変量および射影比率のみとして記述される。
+  本リポジトリは、高次元格子対称性（ $E_8 / H_4 / F_4$ ）、直交射影演算子（ $P_1 + P_2 = 1, \, P_1 P_2 = 0$ ）、および離散的な巡回フレームレート（ $C_n$ ）から導出される純粋代数・無次元・非計量の構造モデルを提示するものである。連続的な物理時間、人間が定義した計量単位（メートル、天文単位、質量、角度の度数法）、および偶然の微惑星衝突仮説は一切排除されている。すべての惑星階層、空隙、および自転軸の配向は、射影元（ $S^3 / \mathbb{H}$ ）から継承されたスケール不変なトポロジカル不変量および射影比率のみとして記述される。
 
 ---
 
@@ -24,13 +24,13 @@
   Under total orthogonal decomposition ($P_1 + P_2 = 1$), confining continuous thermal fluctuations into a phase-locked core ($P_1$) inevitably projects four singular dissipation nodes onto the orthogonal complement ($P_2 = 1 - P_1$), corresponding to the four basis units of quaternions $\mathbb{H}$ ($1, i, j, k$) and the vertices of a 4-simplex. Just as $H_4$-locked magnetic fusion confinement produces four orthogonal thermal exhaust nozzles, the Solar System manifests four outer giant nodes (Jupiter, Saturn, Uranus, and Neptune) to absorb surplus angular momentum and energy.
 
 * **日本語:**  
-  系の中心において、太陽の核融合プロセスは $E_8$ 格子からの黄金比射影である $H_4$ コクセター対称性と、PP鎖の24基本単位およびコクセター数（$h = 10, 30$）の積からなる $720$ 離散フレームレート（$C_{720}$）によって位相ロックされている。  
-  全自由度の直交分解（$P_1 + P_2 = 1$）のもとで、連続的な熱揺らぎを位相ロック核（$P_1$）に閉じ込めると、その直交補空間（$P_2 = 1 - P_1$）側には四元数 $\mathbb{H}$ の4基底（$1, i, j, k$）および4次元単体に対応する**4つの特異な放熱・放出ノード**が必然的に立ち上がる。$H_4$ 位相ロック磁場閉じ込めにおいて直交成分として4点の放熱集中点（トポロジカル・ノズル）が現れるのと全く同じ代数構造が、太陽系スケールでは**4つの巨大惑星（木星・土星・天王星・海王星）**として具現化する。
+  系の中心において、太陽の核融合プロセスは $E_8$ 格子からの黄金比射影である $H_4$ コクセター対称性と、PP鎖の24基本単位およびコクセター数（ $h = 10, 30$ ）の積からなる $720$ 離散フレームレート（ $C_{720}$ ）によって位相ロックされている。  
+  全自由度の直交分解（ $P_1 + P_2 = 1$ ）のもとで、連続的な熱揺らぎを位相ロック核（ $P_1$ ）に閉じ込めると、その直交補空間（ $P_2 = 1 - P_1$ ）側には四元数 $\mathbb{H}$ の4基底（ $1, i, j, k$ ）および4次元単体に対応する**4つの特異な放熱・放出ノード**が必然的に立ち上がる。 $H_4$ 位相ロック磁場閉じ込めにおいて直交成分として4点の放熱集中点（トポロジカル・ノズル）が現れるのと全く同じ代数構造が、太陽系スケールでは**4つの巨大惑星（木星・土星・天王星・海王星）**として具現化する。
 
 ---
 
 ## 2. Derivation of the "4 + 4" Planetary Architecture from the $F_4$ 24-Cell
-## 2. 正24胞体（$F_4$）の直交分解による「4＋4」惑星配置の導出
+## 2. 正24胞体（ $F_4$ ）の直交分解による「4＋4」惑星配置の導出
 
 * **English:**  
   Prior to projection descent into 3D space, the structural skeleton of the system is governed by the self-dual 24-cell ($F_4$ symmetry, corresponding to the 24 Hurwitz unit quaternions). Its 24 vertices split orthogonally into two dual polytopes:
@@ -44,7 +44,7 @@
 
   $$24\text{-cell} \; (F_4) \; = \; \underbrace{8\text{-vertex } (16\text{-cell} : P_2)}_{\text{局在・剛体・結晶軸}} \; \oplus \; \underbrace{16\text{-vertex } (8\text{-cell} : P_1)}_{\text{非局在・流体・回転位相}}$$
 
-  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（$s = 0$）を挟んだ**対称な「4＋4」惑星階層**が導出される。
+  この「8 ＋ 16 ＝ 24」の直交分割が射影降下（半射影による符号縮退）することで、自己双対の境界壁（ $s = 0$ ）を挟んだ**対称な「4＋4」惑星階層**が導出される。
 
 | Domain / 階層領域 | Pre-Projection Algebra / 射影前の代数構造 | Projected Expression / 射影降下後の表現 | Dominant Component / 支配成分 |
 | :--- | :--- | :--- | :--- |
@@ -64,9 +64,9 @@
   2. **Boundary Apoptosis:** Across the dual inversion wall ($s \in [-0.7, 0.0]$), degrees of freedom unable to synchronize with rational frame ratios ($2:1, 9:4, 5:2, 3:1$) undergo destructive phase interference and are spontaneously eliminated (**apoptosis**). The Main Asteroid Belt and Kirkwood gaps are thus interference fringes of boundary conditions rather than collision debris.
 
 * **日本語:**  
-  系が完全な球対称性（$SO(3)$）を保持していた場合、分布は連続的となり、離散的な軌道空隙や明確な固体・気体の相転移は生じない。  
+  系が完全な球対称性（ $SO(3)$ ）を保持していた場合、分布は連続的となり、離散的な軌道空隙や明確な固体・気体の相転移は生じない。  
   1. **2重重心オフセットによる対称性の破れ：** 中心の $H_4$ ロック（太陽）と外部第1ノード（木星 `N5`）がペアを組むことで、力学的回転中心が幾何学的中心からわずかにオフセット（偏心）する。このズレが系全体に異方性と巡回フレームレート $C_n$ における整数比共鳴条件を強制する。  
-  2. **境界アポトーシス（不要な自由度の自発的消去）：** 双対反転面の手前（$s \in [-0.7, 0.0]$）において、基準フレームレート $C_n$ の有理数比（$2:1, 9:4, 5:2, 3:1$）に同期できない位相自由度は激しい干渉を起こし、系外へと自発的に消去（**アポトーシス**）される。小惑星帯およびカークウッドの空隙は、天体衝突の残骸ではなく、直交射影境界における**干渉縞**そのものである。
+  2. **境界アポトーシス（不要な自由度の自発的消去）：** 双対反転面の手前（ $s \in [-0.7, 0.0]$ ）において、基準フレームレート $C_n$ の有理数比（ $2:1, 9:4, 5:2, 3:1$ ）に同期できない位相自由度は激しい干渉を起こし、系外へと自発的に消去（**アポトーシス**）される。小惑星帯およびカークウッドの空隙は、天体衝突の残骸ではなく、直交射影境界における**干渉縞**そのものである。
 
 ---
 
@@ -78,8 +78,8 @@
   In 4D Euclidean space $\mathbb{R}^4$, two orthogonal planes ($xy$ and $zw$) intersect solely at the origin. While inner nodes (`N1`–`N6`) lock their Hopf fibers ($S^1$) parallel to the normal of the base orbital plane ($xy$), reaching the outer critical boundary (`N7`) releases normal confinement. The rotational degree of freedom folded into the orthogonal complement plane ($zw$) unfolds directly into the radial base plane, forming an **orthogonal terminal valve** that connects internal angular momentum to the external ambient field—isomorphic to magnetic mirror end-loss nozzles in $H_4$ plasma confinement.
 
 * **日本語:**  
-  天王星（`N7`）の自転軸が公転面に対してほぼ横倒し（スピン軸と軌道法線の内積がゼロへ収束：$\langle v_{\text{spin}}, v_{\text{orb}} \rangle \to 0$）となっている現象は、巨大天体の斜め衝突という偶然ではなく、系の外縁境界における**トポロジカルな直交転移（$P_1 \perp P_2$ の反転）**である。  
-  4次元空間 $\mathbb{R}^4$ において、2つの直交平面（公転面に対応する $xy$ 平面と、余剰位相空間に対応する $zw$ 平面）は原点のみで交わり互いに直交する。内側ノード（`N1`〜`N6`）ではホップ束のファイバー（$S^1$）が底空間（$xy$ 平面）の法線方向にロックされているが、外縁の臨界境界（`N7`）に達すると法線拘束が消失し、直交補平面（$zw$ 平面）に畳み込まれていた回転自由度が公転面そのものへと展開される。これは $H_4$ プラズマ閉じ込めにおける磁気ミラー端面バルブと同型な**外縁放出ノズル**として機能する。
+  天王星（`N7`）の自転軸が公転面に対してほぼ横倒し（スピン軸と軌道法線の内積がゼロへ収束： $\langle v_{\text{spin}}, v_{\text{orb}} \rangle \to 0$ ）となっている現象は、巨大天体の斜め衝突という偶然ではなく、系の外縁境界における**トポロジカルな直交転移（ $P_1 \perp P_2$ の反転）**である。  
+  4次元空間 $\mathbb{R}^4$ において、2つの直交平面（公転面に対応する $xy$ 平面と、余剰位相空間に対応する $zw$ 平面）は原点のみで交わり互いに直交する。内側ノード（`N1`〜`N6`）ではホップ束のファイバー（ $S^1$ ）が底空間（ $xy$ 平面）の法線方向にロックされているが、外縁の臨界境界（`N7`）に達すると法線拘束が消失し、直交補平面（ $zw$ 平面）に畳み込まれていた回転自由度が公転面そのものへと展開される。これは $H_4$ プラズマ閉じ込めにおける磁気ミラー端面バルブと同型な**外縁放出ノズル**として機能する。
 
 ---
 
@@ -105,12 +105,12 @@
   Under this hypothesis, the Solar System is not a historical artifact shaped by random collisions, but a **stationary geometric hologram projected continuously onto a 3-dimensional screen from higher-dimensional self-dual symmetries**.
 
 * **日本語:**  
-  我々3次元の観測者は、射影元である4次元超球面 $S^3$（および高次元格子 $E_8 / H_4 / F_4$）の全体構造を同時に知覚することができない。したがって、3次元空間で観測される惑星の「公転」「自転」「歳差運動」とは、連続的な時間の中を物体が移動している現象ではなく、**射影元に静的に畳み込まれているホップ束（$S^1 \hookrightarrow S^3 \to S^2$）の位相構造を、巡回フレームレート（$C_n$）の回転によって1コマずつ「巻き戻して（unwinding）」展開している観測プロセス**であるという仮説が導かれる。
+  我々3次元の観測者は、射影元である4次元超球面 $S^3$ （および高次元格子 $E_8 / H_4 / F_4$ ）の全体構造を同時に知覚することができない。したがって、3次元空間で観測される惑星の「公転」「自転」「歳差運動」とは、連続的な時間の中を物体が移動している現象ではなく、**射影元に静的に畳み込まれているホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）の位相構造を、巡回フレームレート（ $C_n$ ）の回転によって1コマずつ「巻き戻して（unwinding）」展開している観測プロセス**であるという仮説が導かれる。
   * **公転（軌道運動）：** 底空間 $S^2$ 上へ射影された離散ノード（ゼロ席）の巡回インデックス送り。
-  * **自転と歳差：** 各ノードに付随するファイバー $S^1$（クリフォード平行線のねじれ）の局所的な位相回転。
-  * **外縁境界（`N7`）の横倒し：** 巻き戻しの終端境界において、ファイバー $S^1$ のねじれが底空間 $S^2$ の接平面へと完全に展開され、射影元の直交構造（$P_1 \perp P_2$）が露出した姿。
+  * **自転と歳差：** 各ノードに付随するファイバー $S^1$ （クリフォード平行線のねじれ）の局所的な位相回転。
+  * **外縁境界（`N7`）の横倒し：** 巻き戻しの終端境界において、ファイバー $S^1$ のねじれが底空間 $S^2$ の接平面へと完全に展開され、射影元の直交構造（ $P_1 \perp P_2$ ）が露出した姿。
 
-  この視点に立てば、太陽系は「過去の偶然の衝突や重力収縮によって作られた歴史的産物」ではなく、**高次元の自己双対対称性（$F_4$ 正24胞体の $8+16$ 分割と $H_4$ 位相ロック）が、3次元という低次元スクリーンに常時投影し続けている定常的な幾何学的ホログラム**である。
+  この視点に立てば、太陽系は「過去の偶然の衝突や重力収縮によって作られた歴史的産物」ではなく、**高次元の自己双対対称性（ $F_4$ 正24胞体の $8+16$ 分割と $H_4$ 位相ロック）が、3次元という低次元スクリーンに常時投影し続けている定常的な幾何学的ホログラム**である。
 
 ---
 

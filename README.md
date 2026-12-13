@@ -9,10 +9,10 @@
 ## Scope and Axiomatic Boundaries / 考察の射程と公理的境界
 
 * **English:**  
-  This repository presents a purely algebraic, dimensionless, and non-metric structural model derived from high-dimensional lattice symmetries ($E_8 / H_4 / F_4$), orthogonal projection operators ($P_1 + P_2 = 1, \, P_1 P_2 = 0$), and discrete cyclic frame rates ($C_n$). It intentionally excludes continuous physical time, human-defined measurement units (meters, AU, kilograms, degrees), and stochastic planetesimal collision hypotheses. All planetary hierarchies, gaps, and axial orientations are treated strictly as scale-free topological invariants and projection ratios inherited from the source manifold ($S^3 / \mathbb{H}$).
+  This repository presents a purely algebraic, dimensionless, and non-metric structural model derived from high-dimensional lattice symmetries ($E_8 / H_4 / F_4$), orthogonal projection operators ($P_1 + P_2 = 1, \, P_1 P_2 = 0$), and discrete cyclic frame rates ($C_n$). It intentionally excludes continuous physical time, measurement units (meters, AU, kilograms, degrees), and stochastic planetesimal collision hypotheses. All planetary hierarchies, gaps, and axial orientations are treated strictly as scale-free topological invariants and projection ratios inherited from the source manifold ($S^3 / \mathbb{H}$).
 
 * **日本語:**  
-  本リポジトリは、高次元格子対称性（ $E_8 / H_4 / F_4$ ）、直交射影演算子（ $P_1 + P_2 = 1, \, P_1 P_2 = 0$ ）、および離散的な巡回フレームレート（ $C_n$ ）から導出される純粋代数・無次元・非計量の構造モデルを提示するものである。連続的な物理時間、人間が定義した計量単位（メートル、天文単位、質量、角度の度数法）、および偶然の微惑星衝突仮説は一切排除されている。すべての惑星階層、空隙、および自転軸の配向は、射影元（ $S^3 / \mathbb{H}$ ）から継承されたスケール不変なトポロジカル不変量および射影比率のみとして記述される。
+  本リポジトリは、高次元格子対称性（ $E_8 / H_4 / F_4$ ）、直交射影演算子（ $P_1 + P_2 = 1, \, P_1 P_2 = 0$ ）、および離散的な巡回フレームレート（ $C_n$ ）から導出される純粋代数・無次元・非計量の構造モデルを提示するものである。連続的な物理時間、計量単位（メートル、天文単位、質量、角度の度数法）、および偶然の微惑星衝突仮説は一切排除されている。すべての惑星階層、空隙、および自転軸の配向は、射影元（ $S^3 / \mathbb{H}$ ）から継承されたスケール不変なトポロジカル不変量および射影比率のみとして記述される。
 
 ---
 

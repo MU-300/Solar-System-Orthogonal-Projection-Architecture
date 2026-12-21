@@ -1,8 +1,9 @@
 # Orthogonal Projection Architecture of the Solar System: Dual Decomposition of the 24-Cell ($F_4$), Barycentric Boundary Apoptosis, and Hopf Unwinding
 # 太陽系の直交射影アーキテクチャ：正24胞体（ $F_4$ ）の双対分割・2重重心アポトーシス・ホップ束の巻き戻し
 
-**Author:** Moriaki Mizuno (MU-300 / Jayhawk)  
-**License:** CC0 1.0 Universal (Public Domain Dedication)
+* **Author:** Moriaki Mizuno
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25478993.svg)](https://doi.org/10.5281/zenodo.25478993)
+* **License:** CC0 1.0 Universal (Public Domain Dedication)
 
 ---
 

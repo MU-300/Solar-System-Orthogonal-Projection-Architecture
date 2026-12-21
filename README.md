@@ -73,10 +73,40 @@ $$
   1. **2重重心オフセットによる対称性の破れ：** 中心の $H_4$ ロック（太陽）と外部第1ノード（木星 `N5`）がペアを組むことで、力学的回転中心が幾何学的中心からわずかにオフセット（偏心）する。このズレが系全体に異方性と巡回フレームレート $C_n$ における整数比共鳴条件を強制する。  
   2. **境界アポトーシス（不要な自由度の自発的消去）：** 双対反転面の手前（ $s \in [-0.7, 0.0]$ ）において、基準フレームレート $C_n$ の有理数比（ $2:1, 9:4, 5:2, 3:1$ ）に同期できない位相自由度は激しい干渉を起こし、系外へと自発的に消去（**アポトーシス**）される。小惑星帯およびカークウッドの空隙は、天体衝突の残骸ではなく、直交射影境界における**干渉縞**そのものである。
 
+## 4. Pure $C_{10}$ Discrete Perihelion Shift (Mercury)
+
+## 4. 純粋 $C_{10}$ 離散ステップによる水星近日点移動
+
+* **English:**
+  Rather than attributing Mercury's perihelion precession to a continuous spacetime curvature metric or an external holonomy offset, this model interprets the shift as an intrinsic phase misalignment within the discrete cyclic frame rate $C_{10}$.
+
+  1. **Intrinsic Incommensurability ($C_{10}$ and $\phi$):** Because the foundational frame rate $C_{10}$ is bound to fivefold/tenfold non-crystalline symmetry involving the golden ratio $\phi$, discrete cyclic steps do not close back onto the exact same projection coordinate after a single revolution.
+  2. **Discrete Phase Jump (No Continuous Interpolation):** Each cycle ($k = 0, 10, 20, \dots$) shifts the perihelion marker counterclockwise purely as an accumulation of discrete step transitions on the dimensionless orthogonal projection plane $(P_1, P_2)$.
+
+* **日本語：**
+  水星の近日点移動を連続時空の曲率計量や外付けのホロノミー・オフセットに起因するものとみなすのではなく、本モデルでは離散巡回フレームレート $C_{10}$ 内部に備わる本質的な位相の非整合性として解釈する。
+
+  1. **本質的な非整合性（ $C_{10}$ と黄金比 $\phi$ ）：** 基準フレームレート $C_{10}$ は黄金比 $\phi$ を伴う5重／10重の非結晶対称性に紐づくため、1巡回の離散ステップを終えても元の射影座標へ完全には閉じない。
+  2. **離散位相跳躍（連続補間なし）：** 無次元直交射影平面 $(P_1, P_2)$ 上において、各サイクル（ $k = 0, 10, 20, \dots$ ）の先頭（近日点）は連続的に回転するのではなく、離散ステップの蓄積として反時計回りへ跳躍・シフトする。
+
+![Pure C10 Discrete Precession](mercury_pure_c10_precession.png)
+
+> **Note on Discrete Visualization / 離散描画に関する注記:**  
+> This simulation plots strictly discrete phase jumps on the cyclic step $C_{10}$ without continuous trajectory interpolation or external holonomy shifts, directly reflecting the metric-free, discrete-time premise of the model.  
+> 本シミュレーションは連続的な軌道補間や外付けのホロノミー・シフトを一切行わず、純粋な離散巡回ステップ $C_{10}$ 上の位相跳躍のみを点群として直接描画しており、本モデルの非計量・離散ステップの前提を厳密に反映しています。
+
+* **Discrete $C_{10}$ Steps (Circles):** 120 frames representing 12 cycles of $C_{10}$ (10 discrete steps per cycle).
+* **Perihelion Shift (Diamonds, $k = 0, 10, 20\dots$):** Starting from the right (purple, $k=0$), each subsequent $C_{10}$ cycle shifts counterclockwise (purple $\to$ pink $\to$ orange $\to$ yellow).
+* **Origin (Star):** Reference center (Zero-Seat) in the dimensionless orthogonal projection plane $(P_1, P_2)$.
+
+* **離散 $C_{10}$ ステップ（円点）：** $C_{10}$ の12巡回（1周＝10離散ステップ、計120フレーム）を表します。
+* **近日点移動（菱形マーカー, $k = 0, 10, 20\dots$）：** 右端の紫（ $k=0$ ）を起点に、1巡回ごとに反時計回り（紫 → ピンク → 橙 → 黄）へ離散シフトしています。
+* **原点（星印）：** 無次元直交射影平面 $(P_1, P_2)$ における基準点（ゼロ座）です。
+
 ---
 
-## 4. Orthogonal Axis Transition at the Outer Boundary (Uranus Flop)
-## 4. 外縁境界（天王星）における直交軸転移の幾何学
+## 5. Orthogonal Axis Transition at the Outer Boundary (Uranus Flop)
+## 5. 外縁境界（天王星）における直交軸転移の幾何学
 
 * **English:**  
   The nearly orthogonal axial orientation of Uranus (`N7`, where the inner product between the spin axis and orbital normal drops to zero: $\langle v_{\text{spin}}, v_{\text{orb}} \rangle \to 0$) is not the scar of a giant oblique impact, but a deterministic **topological flop ($P_1 \perp P_2$)** at the outer boundary of the potential well.  
